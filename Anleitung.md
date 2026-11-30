@@ -256,10 +256,12 @@ Versuche nun, für die einzelnen Elemente andere Farben einzusetzen. Schau Dir d
 
 ### Glossar
 
-| Begriff            | Erklärung                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Git                | ein Versionierungs- und Versionen-Management-Tool (**nicht zu verwechseln mit GitHub**)                         |
-| GitHub             | ein Cloud-Anbieter, bei welchem Git-Repositories gehosted und verwaltet werden können                           |
-| Repository         | (übersetzt: **Ablage**) ein Ort, an welchem ein Git-Projekt abgelegt wird (lokal oder online)                   |
-| Terminal           | (auch: **Kommandozeile**) ein Fenster, in welchem der Computer über **Befehle** konfiguriert und gesteuert wird |
-| Visual Studio Code | ein kostenloser Text-Editor, mit welchen man Text und Programmcode erstellen, bearbeiten und testen kann        |
+| Begriff            | Erklärung                                                                                                                                                       |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------  |
+| CSS                | (**C**ascading **S**tyle **S**heet) eine **Stylesheet-Sprache**, in welcher die **Darstellung** der Inhalte einer Website definiert werden kann                 |
+| Git                | ein Versionierungs- und Versionen-Management-Tool (**nicht zu verwechseln mit GitHub**)                                                                         |
+| GitHub             | ein Cloud-Anbieter, bei welchem Git-Repositories gehosted und verwaltet werden können                                                                           |
+| HTML               | (**H**yper**t**ext **M**arkup **L**anguage) eine **Auszeichnungssprache**, in welcher die **Struktur** und der **Inhalt** einer Website definiert werden können |
+| Repository         | (übersetzt: **Ablage**) ein Ort, an welchem ein Git-Projekt abgelegt wird (lokal oder online)                                                                   |
+| Terminal           | (auch: **Kommandozeile**) ein Fenster, in welchem der Computer über **Befehle** konfiguriert und gesteuert wird                                                 |
+| Visual Studio Code | ein kostenloser Text-Editor, mit welchen man Text und Programmcode erstellen, bearbeiten und testen kann                                                        |

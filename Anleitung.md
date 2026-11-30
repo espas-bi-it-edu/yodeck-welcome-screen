@@ -256,8 +256,10 @@ Versuche nun, für die einzelnen Elemente andere Farben einzusetzen. Schau Dir d
 
 ### Glossar
 
-| Begriff            | Erklärung                                                                               | Weitere Informationen                                |
-| ------------------ | --------------------------------------------------------------------------------------- | ---------------------------------------------------- |
-| Git                | ein Versionierungs- und Versionen-Management-Tool                                       | [Git auf W3Schools](https://www.w3schools.com/git/)  |
-| GitHub             | ein Cloud-Anbieter, bei welchem Git-Repositories hosted werden können                   |                                                      |
-| Visual Studio Code | ein kostenloser Text-Editor, mit welchen man Programmcode erstellen und bearbeiten kann | [Visual Studio Code](https://code.visualstudio.com/) |
+| Begriff            | Erklärung                                                                                                       |
+| ------------------ | --------------------------------------------------------------------------------------------------------------- |
+| Git                | ein Versionierungs- und Versionen-Management-Tool (**nicht zu verwechseln mit GitHub**)                         |
+| GitHub             | ein Cloud-Anbieter, bei welchem Git-Repositories gehosted und verwaltet werden können                           |
+| Repository         | (übersetzt: **Ablage**) ein Ort, an welchem ein Git-Projekt abgelegt wird (lokal oder online)                   |
+| Terminal           | (auch: **Kommandozeile**) ein Fenster, in welchem der Computer über **Befehle** konfiguriert und gesteuert wird |
+| Visual Studio Code | ein kostenloser Text-Editor, mit welchen man Text und Programmcode erstellen, bearbeiten und testen kann        |

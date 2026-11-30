@@ -239,7 +239,7 @@ body {
 }
 ```
 
-Versuche nun, für die einzelnen Elemente andere Farben einzusetzen. Schau Dir dafür deine Seite im Browser an, um zu sehen, was sich verändert. Wenn Du ein eigenes Design gefunden hast, das gut lesbar ist und das Dir gefällt, erstelle wieder eine neue Version.
+Versuche nun, für die einzelnen Elemente andere Farben einzusetzen. Schau Dir dafür deine Seite im Browser an, um zu sehen, was sich verändert. Wenn Du ein eigenes Design gefunden hast, das gut lesbar ist und das Dir gefällt, erstelle wieder eine neue Version und zeige deine Arbeit der Fachperson.
 
 > [!TIP]
 > **Beispiel: Dunkler Hintergrund**

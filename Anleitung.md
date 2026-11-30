@@ -252,6 +252,12 @@ Versuche nun, für die einzelnen Elemente andere Farben einzusetzen. Schau Dir d
 
 ---
 
+## 3 - Reflexion
+
+Du hast im Rahmen dieser Aufgabe die Grundprinzipien eines **Git-Projekts** kennengelernt. Du hast über das **Terminal** ein bestehendes Projekt **geklont** und auf einem eigenen **Branch** neue **Commits** erstellt und diese **pushed**. Du hast mit der Applikation **Visual Studio Code** gearbeitet und Änderungen an **HTML-** und **CSS-Code** vorgenommen.
+
+---
+
 ## Weitere Informationen
 
 ### Glossar

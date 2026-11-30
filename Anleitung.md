@@ -127,7 +127,7 @@ Der Befehl nimmt alle Dateien, die gegenüber der vorherigen Version Veränderun
 > **Beispiel:**
 >
 > ```sh
-> git add index.html
+> git add src/index.html
 > ```
 
 #### 2.2.2 - Commit

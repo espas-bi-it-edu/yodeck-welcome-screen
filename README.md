@@ -56,7 +56,7 @@ git checkout -b Vorname-Nachname
 > git checkout -b Max-Mustermann
 > ```
 
-Nun existiert Dein Branch bei Dir auf dem Computer, also **lokal**. Damit er aber auch auf der GitHub Repository im Internet, also auf dem sogenannten **remote** existiert, musst Du ihn mit einem **`push`** hochladen. Verwende dafür den Befehl:
+Nun existiert Dein Branch bei Dir auf dem Computer, also **lokal**. Damit er aber auch auf der GitHub Repository im Internet, also auf dem sogenannten **remote** existiert, musst Du ihn mit einem **`push`** hochladen. Verwende dafür den Befehl mit **Deinem Namen** eingesetzt und mit **Bindestrich**:
 
 ```sh
 git push -u origin Vorname-Nachname

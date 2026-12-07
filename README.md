@@ -4,7 +4,7 @@ Wilkommen beim **Yodeck Welcome Screen Projekt**! Hier wirst Du einfache Änderu
 
 ## 1 - Projekt aufsetzen
 
-Damit Du überhaupt mit dem Yodeck-Projekt anfangen kannst, musst Du es zuerst aus dem Internet herunterladen. Code-Projekte wie dieses hier werden oftmals in sogenannten **Repositories** auf **GitHub** (wo Du dich im Moment auch gerade befindest) abgelegt und können von da **geklont** werden. Ein Klon ist eine lokale Kopie der GitHub-Repository auf Deinem Computer, auf welcher Du arbeiten kannst.
+Damit Du überhaupt mit dem Yodeck-Projekt anfangen kannst, musst Du es zuerst aus dem Internet herunterladen. Code-Projekte wie dieses hier werden oftmals in sogenannten **Repositories** auf **GitHub** (wo Du Dich im Moment auch gerade befindest) abgelegt und können von da **geklont** werden. Ein Klon ist eine lokale Kopie der GitHub-Repository auf Deinem Computer, auf welcher Du arbeiten kannst.
 
 ### 1.1 - Repository klonen
 
@@ -64,7 +64,7 @@ git push -u origin Vorname-Nachname
 
 Der Befehl erstellt Deinen Branch auf dem GitHub Repository und **verlinkt** ihn mit Deinem **lokalen Branch**. Wenn Du dann in den nächsten Schritten Änderungen am Code vornimmst und diese auf GitHub hochlädst, weiss Git nun, wo es die Aktualisierungen hinlegen muss.
 
-Jetzt bist Du bereit, dich in den Code zu stürzen.
+Jetzt bist Du bereit, Dich in den Code zu stürzen.
 
 ---
 
@@ -76,13 +76,13 @@ In den nächsten Schritten wirst Du Anpassungen am Code vornehmen. Dafür brauch
 code .
 ```
 
-Visual Studio Code ist eine Entwicklungsumgebung, in welcher Programmcode gelesen, bearbeitet und getestet werden kann. Du hast links ein Explorer-Fenster (1), welches die Ordner und Dateien des aktuell geöffneten Projekts anzeigt. Im Hauptfenster (2) in der Mitte werden Dateien gelesen und bearbeitet. Ausserdem kannst du ein Panel mit einem Terminal (3) öffnen, indem du im Menü-Band (4) ganz oben auf `Terminal > New Terminal` klickst.
+Visual Studio Code ist eine Entwicklungsumgebung, in welcher Programmcode gelesen, bearbeitet und getestet werden kann. Du hast links ein Explorer-Fenster (1), welches die Ordner und Dateien des aktuell geöffneten Projekts anzeigt. Im Hauptfenster (2) in der Mitte werden Dateien gelesen und bearbeitet. Ausserdem kannst Du ein Panel mit einem Terminal (3) öffnen, indem Du im Menü-Band (4) ganz oben auf `Terminal > New Terminal` klickst.
 
 ![Screenshot VSCode](docs/screenshots/vscode.png)
 
 ### 2.1 - Namen des Schnupperer einsetzen
 
-Suche im Explorer (links) im `src`-Ordner nach der Datei `index.html` und klicke sie an. In einem `html`-File wird der **Aufbau** und der **Inhalt** einer **Webseite** definiert. Schau dir die Datei ein wenig an und sieh, ob Du die Struktur verstehst, dann suche die folgende Stelle und setze den Namen des nächsten Schnupperers an der passenden Stelle ein. Wende dich an die Fachperson, sie wird dir den Namen sagen, den du einfügen sollst.
+Suche im Explorer (links) im `src`-Ordner nach der Datei `index.html` und klicke sie an. In einem `html`-File wird der **Aufbau** und der **Inhalt** einer **Webseite** definiert. Schau Dir die Datei ein wenig an und sieh, ob Du die Struktur verstehst, dann suche die folgende Stelle und setze den Namen des nächsten Schnupperers an der passenden Stelle ein. Wende Dich an die Fachperson, sie wird Dir den Namen sagen, den Du einfügen sollst.
 
 ```html
 <!-- Willkommen -->
@@ -99,13 +99,13 @@ Suche im Explorer (links) im `src`-Ordner nach der Datei `index.html` und klicke
 ```
 
 > [!TIP]
-> Wenn du sehen willst, wie die Webseite mit deinen Änderungen aussieht, dann kannst du sie ganz einfach im Web-Browser öffnen indem du im Windows Explorer die `index.html`-Datei öffnest. Wenn Du weitere Änderungen vornimmst, musst Du die Seite neu laden, damit sie angezeigt werden.
+> Wenn Du sehen willst, wie die Webseite mit Deinen Änderungen aussieht, dann kannst Du sie ganz einfach im Web-Browser öffnen indem Du im Windows Explorer die `index.html`-Datei öffnest. Wenn Du weitere Änderungen vornimmst, musst Du die Seite neu laden, damit sie angezeigt werden.
 
 ---
 
 ### 2.2 - Neue Version erstellen
 
-Jetzt hast Du deine erste Änderung am Code gemacht. Nun wirst Du diese neue Version auf GitHub hochladen. Das passiert in drei Phasen:
+Jetzt hast Du Deine erste Änderung am Code gemacht. Nun wirst Du diese neue Version auf GitHub hochladen. Das passiert in drei Phasen:
 
 1. **Staging**: Bereitstellen der Dateien, die in die neue Version (oder **Commit**) aufgenommen werden sollen
 2. **Commit**: Erstellen der neuen Version
@@ -132,7 +132,7 @@ Der Befehl nimmt alle Dateien, die gegenüber der vorherigen Version Veränderun
 
 #### 2.2.2 - Commit
 
-Ein **Commit** ist ein **Snapshot** oder vereinfacht eine neue **Version** des Projekts. Mit einem Commit erstellst du einen Version der Applikation, die später angeschaut oder wiederhergestellt werden kann. Ein Commit besteht aus den **Dateien**, die in dieser Version verändert wurden (und die du im Schritt [**Staging**](#221---staging) bereitgestellt hast), und einer **Commit-Message**, die in wenigen Worten beschreibt, was in dieser Version verändert wurde.
+Ein **Commit** ist ein **Snapshot** oder vereinfacht eine neue **Version** des Projekts. Mit einem Commit erstellst Du einen Version der Applikation, die später angeschaut oder wiederhergestellt werden kann. Ein Commit besteht aus den **Dateien**, die in dieser Version verändert wurden (und die Du im Schritt [**Staging**](#221---staging) bereitgestellt hast), und einer **Commit-Message**, die in wenigen Worten beschreibt, was in dieser Version verändert wurde.
 
 Erstelle Deinen Commit mit dem Befehl:
 
@@ -151,7 +151,7 @@ git commit -m "Nachricht"
 
 #### 2.2.3 - Push
 
-Die neue Version hast Du jetzt auf deinem Computer erstellt. Jetzt musst Du sie noch auf den GitHub-Server hochladen. Das geht ganz einfach mit:
+Die neue Version hast Du jetzt auf Deinem Computer erstellt. Jetzt musst Du sie noch auf den GitHub-Server hochladen. Das geht ganz einfach mit:
 
 ```sh
 git push
@@ -166,7 +166,7 @@ Der Befehl nimmt alle neuen Versionen und schickt sie zum GitHub-Server, wo sie 
 
 ### 2.3 - Namen und Funktion des Götti einsetzen
 
-Nun machst Du eine weitere Änderung im Code der `index.html`-Datei. Setze an der unten angezeigten Stelle den Namen und die Funktion des **Götti** für den neuen Schnupperer ein. Wende dich wieder an die Fachperson, um den Namen und die Funktion zu erfahren.
+Nun machst Du eine weitere Änderung im Code der `index.html`-Datei. Setze an der unten angezeigten Stelle den Namen und die Funktion des **Götti** für den neuen Schnupperer ein. Wende Dich wieder an die Fachperson, um den Namen und die Funktion zu erfahren.
 
 ```html
 <!-- Götti -->
@@ -192,7 +192,7 @@ Wenn Du das erledigt hast, erstelle wieder eine neue Version, so wie Du es im Ka
 
 ### 2.4 - Farben anpassen
 
-Das Yodeck-Projekt arbeitet mit einigen vordefinierten Farben, die hier über **Variablen** eingesetzt verden. Variablen sind Worte im Code, die für einen beliebigen Wert stehen können, wie beispielsweise ein `x` in der Mathematik. Die **Definition** der Farbvariablen findest du ganz am Anfang der `index`-Datei. Hier werden die Werte der einzelnen Variablen festgelegt.
+Das Yodeck-Projekt arbeitet mit einigen vordefinierten Farben, die hier über **Variablen** eingesetzt verden. Variablen sind Worte im Code, die für einen beliebigen Wert stehen können, wie beispielsweise ein `x` in der Mathematik. Die **Definition** der Farbvariablen findest Du ganz am Anfang der `index`-Datei. Hier werden die Werte der einzelnen Variablen festgelegt.
 
 ```css
 :root {
@@ -239,7 +239,7 @@ body {
 }
 ```
 
-Versuche nun, für die einzelnen Elemente andere Farben einzusetzen. Schau Dir dafür deine Seite im Browser an, um zu sehen, was sich verändert. Wenn Du ein eigenes Design gefunden hast, das gut lesbar ist und das Dir gefällt, erstelle wieder eine neue Version und zeige deine Arbeit der Fachperson.
+Versuche nun, für die einzelnen Elemente andere Farben einzusetzen. Schau Dir dafür Deine Seite im Browser an, um zu sehen, was sich verändert. Wenn Du ein eigenes Design gefunden hast, das gut lesbar ist und das Dir gefällt, erstelle wieder eine neue Version und zeige Deine Arbeit der Fachperson.
 
 > [!TIP]
 > **Beispiel: Dunkler Hintergrund**

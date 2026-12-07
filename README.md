@@ -107,9 +107,9 @@ Suche im Explorer (links) im `src`-Ordner nach der Datei `index.html` und klicke
 
 Jetzt hast Du Deine erste Änderung am Code gemacht. Nun wirst Du diese neue Version auf GitHub hochladen. Das passiert in drei Phasen:
 
-1. **Staging**: Bereitstellen der Dateien, die in die neue Version (oder **Commit**) aufgenommen werden sollen
-2. **Commit**: Erstellen der neuen Version
-3. **Push**: Hochladen der neuen Version
+1. [**Staging**](#221---staging): Bereitstellen der Dateien, die in die neue Version (oder **Commit**) aufgenommen werden sollen
+2. [**Commit**](#222---commit): Erstellen der neuen Version
+3. [**Push**](#223---push): Hochladen der neuen Version
 
 #### 2.2.1 - Staging
 

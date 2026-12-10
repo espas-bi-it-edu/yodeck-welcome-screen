@@ -64,21 +64,22 @@ git push -u origin Vorname-Nachname
 
 Der Befehl erstellt Deinen Branch auf dem GitHub Repository und **verlinkt** ihn mit Deinem **lokalen Branch**. Wenn Du dann in den nächsten Schritten Änderungen am Code vornimmst und diese auf GitHub hochlädst, weiss Git nun, wo es die Aktualisierungen hinlegen muss.
 
-Jetzt bist Du bereit, Dich in den Code zu stürzen.
-
----
-
-## 2 - Code anpassen
-
-In den nächsten Schritten wirst Du Anpassungen am Code vornehmen. Dafür brauchen wir einen passenden Editor, in welchen Du diese Dateien sehen und bearbeiten kannst. Für diese Aufgabe verwendest Du **Visual Studio Code**. Du kannst das Programm mit dem Yodeck-Projekt ganz einfach mit dem folgenden Befehl öffnen:
+Jetzt bist Du bereit, Dich in den Code zu stürzen. Öffne das Projekt mit dem folgenden Befehl:
 
 ```sh
 code .
 ```
 
-Visual Studio Code ist eine Entwicklungsumgebung, in welcher Programmcode gelesen, bearbeitet und getestet werden kann. Du hast links ein Explorer-Fenster (1), welches die Ordner und Dateien des aktuell geöffneten Projekts anzeigt. Im Hauptfenster (2) in der Mitte werden Dateien gelesen und bearbeitet. Ausserdem kannst Du ein Panel mit einem Terminal (3) öffnen, indem Du im Menü-Band (4) ganz oben auf `Terminal > New Terminal` klickst.
+---
+
+## 2 - Code anpassen
+
+In den nächsten Schritten wirst Du Anpassungen am Code vornehmen. Dafür brauchen wir einen passenden Editor, in welchen Du diese Dateien sehen und bearbeiten kannst. Für diese Aufgabe verwendest Du **Visual Studio Code**, eine Entwicklungsumgebung, in welcher Programmcode gelesen, bearbeitet und getestet werden kann. Du hast links ein Explorer-Fenster (1), welches die Ordner und Dateien des aktuell geöffneten Projekts anzeigt. Im Hauptfenster (2) in der Mitte werden Dateien gelesen und bearbeitet. Ausserdem kannst Du ein Panel mit einem integrierten Terminal (3) öffnen, indem Du im Menü-Band (4) ganz oben auf `Terminal > New Terminal` klickst.
 
 ![Screenshot VSCode](docs/screenshots/vscode.png)
+
+> [!NOTE]
+> Nutze für den restlichen Verlauf der Aufgabe das integrierte Terminal.
 
 ### 2.1 - Namen des Schnupperer einsetzen
 

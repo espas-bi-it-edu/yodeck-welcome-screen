@@ -6,7 +6,7 @@ Workflows are automated processes that run when their trigger requirements are f
 
 | Workflow | Summary | Links
 | :--- | :--- | :---
-| `github-pages-deploy` | Deploys the current website on GitHub Pages | [File](github-pages-deploy.yaml) \| [Documentation](/docs/workflows/github-pages-deploy.md)
+| `github-pages-deploy` | Deploys the current website on GitHub Pages | [File](github-pages-deploy.yaml) · [Documentation](/docs/workflows/github-pages-deploy.md)
 
 ## Links
 
